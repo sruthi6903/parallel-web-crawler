@@ -1,0 +1,32 @@
+Run at Thu, 18 Jun 2026 10:11:46 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 9s 932ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 19s 611ms
+
+Run at Thu, 18 Jun 2026 10:21:33 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 1s 328ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 1s 319ms
+
+Run at Thu, 18 Jun 2026 10:24:04 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 4s 396ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 4s 379ms
+
+Run at Thu, 18 Jun 2026 10:25:30 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 5s 349ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 5s 340ms
+
+Run at Thu, 18 Jun 2026 10:27:52 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 5s 326ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 5s 317ms
+
+Run at Thu, 18 Jun 2026 10:28:05 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 4s 273ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 4s 262ms
+
+Run at Thu, 18 Jun 2026 10:29:00 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 6s 734ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 6s 727ms
+
+Run at Thu, 18 Jun 2026 10:31:09 GMT
+com.udacity.webcrawler.ParallelWebCrawler#crawl took 0m 3s 161ms
+com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 3s 153ms
+
